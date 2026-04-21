@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Kotify</string>
+    <string name="kotify">KOTIFY</string>
+    <string name="subtitle">Level Up Your Kotlin!</string>
+    <string name="start_quiz">START QUIZ</string>
+    <string name="levels">LEVELS</string>
+    <string name="vision">VISION</string>
+    <string name="creators">CREATORS</string>
+    <string name="the_creators">THE CREATORS</string>
+    <string name="go_back">GO BACK</string>
+</resources>
